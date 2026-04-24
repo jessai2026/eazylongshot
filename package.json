@@ -1,0 +1,32 @@
+{
+  "name": "eazylongshot",
+  "version": "1.0.0",
+  "description": "A CLI tool to capture full-page screenshots of any webpage, with smart lazy-load handling.",
+  "keywords": [
+    "screenshot",
+    "full-page",
+    "long-screenshot",
+    "puppeteer",
+    "lazy-load",
+    "wechat",
+    "webpage"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bin": {
+    "eazylongshot": "./bin/eazylongshot.js"
+  },
+  "main": "./lib/screenshot.js",
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0",
+    "sharp": "^0.33.0"
+  }
+}
